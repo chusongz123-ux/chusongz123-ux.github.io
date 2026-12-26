@@ -22,6 +22,24 @@ main:
   #   image: ./assets/img/teaser_example.png
 
 
+  - title: "Amortized Bayesian Mechanism Inference for Zero-Shot Counterfactual Prediction of Decision-Dependent Delivery Shortfall Risks in Microgrids"
+    authors: <strong>Chusong Zhang</strong>, Yunting Yao, Chen Tao, Yingjun Wu, Yuanxing Xia, Yuanyi Chen, Qiang Yang
+    # conference_short: 
+    conference: Preprint, 2026.
+    pdf: ./files/BMI_20261226.pdf
+    html: https://zenodo.org/records/25646107
+    image: ./assets/img/bmi.png
+    # notes: Under Review
+    description: >-
+      Introduces the **Bayesian Mechanism Inference (BMI)** framework for zero-shot 
+      counterfactual prediction of delivery-shortfall risks in microgrids. BMI infers 
+      latent EMS mechanisms from historical operating data and propagates their 
+      posterior uncertainty through a physics-based simulator to predict full shortfall 
+      distributions under unobserved commitments.
+
+
+
+
   - title: "Restoring the Right Measure: Posterior-Consistent Flow Matching for PDE Inverse Problems"
     authors: <strong>Chusong Zhang</strong>
     # conference_short: 
